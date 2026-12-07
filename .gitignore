@@ -6,3 +6,6 @@ compile_commands.json
 
 # superpowers session scratch
 /.superpowers/
+
+# agent working docs live outside the repo
+/docs/superpowers/
